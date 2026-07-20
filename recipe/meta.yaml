@@ -1,5 +1,5 @@
 {% set name = "earthkit-geo" %}
-{% set version = "0.5.2" %}
+{% set version = "1.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: fe8772abdcc18763034ec4e9a8bc5e81c85e05680acb4653f9ebbd13a07607cf
+  sha256: 9e80e82d049575bfd2324ff668b251dd8207e34a50f3bf97542bc5205e9682dd
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install . --no-deps --ignore-installed -vv
 
